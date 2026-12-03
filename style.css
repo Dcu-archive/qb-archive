@@ -987,5 +987,18 @@ main {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+    
   }
 }
+.dev-note {
+  margin: 1rem 1rem 0;
+  padding: 0.7rem 1rem;
+  text-align: center;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--flag);
+  background-color: var(--surface);
+  border: 1px dashed var(--flag);
+  border-radius: 8px;
+}
+@media (min-width: 48rem) { .dev-note { margin-inline: 2.5rem; } }
