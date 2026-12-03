@@ -987,9 +987,11 @@ main {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-    
   }
-  .dev-note {
+}
+
+/* ===== Development notice (shown on every page, above the faculties) ===== */
+.dev-note {
   margin: 1rem 1rem 0;
   padding: 0.7rem 1rem;
   text-align: center;
@@ -1000,6 +1002,9 @@ main {
   border: 1px dashed var(--flag);
   border-radius: 8px;
 }
-@media (min-width: 48rem) { .dev-note { margin-inline: 2.5rem; } }
-}
 
+@media (min-width: 48rem) {
+  .dev-note {
+    margin-inline: 2.5rem;
+  }
+}
