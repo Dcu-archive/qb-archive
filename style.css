@@ -993,18 +993,28 @@ main {
 /* ===== Development notice (shown on every page, above the faculties) ===== */
 .dev-note {
   margin: 1rem 1rem 0;
-  padding: 0.7rem 1rem;
-  text-align: center;
-  font-size: 0.82rem;
-  line-height: 1.5;
-  color: var(--flag);
-  background-color: var(--surface);
-  border: 1px dashed var(--flag);
+  padding: 0.85rem 1rem 0.85rem 2.6rem;
+  position: relative;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--text);
+  background-color: rgba(224, 138, 125, 0.12);
+  border: 1px solid var(--flag);
+  border-left: 5px solid var(--flag);
   border-radius: 8px;
 }
 
+.dev-note::before {
+  content: "⚠";
+  position: absolute;
+  left: 0.9rem;
+  top: 0.8rem;
+  font-size: 1.1rem;
+  line-height: 1.4;
+  color: var(--flag);
+}
+
 @media (min-width: 48rem) {
-  .dev-note {
-    margin-inline: 2.5rem;
-  }
+  .dev-note { margin-inline: 2.5rem; }
 }
