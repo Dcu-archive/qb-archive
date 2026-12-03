@@ -989,8 +989,7 @@ main {
     scroll-behavior: auto !important;
     
   }
-}
-.dev-note {
+  .dev-note {
   margin: 1rem 1rem 0;
   padding: 0.7rem 1rem;
   text-align: center;
@@ -1002,3 +1001,5 @@ main {
   border-radius: 8px;
 }
 @media (min-width: 48rem) { .dev-note { margin-inline: 2.5rem; } }
+}
+
